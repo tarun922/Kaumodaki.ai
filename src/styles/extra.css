@@ -1,0 +1,22 @@
+/* hero: stars, spinning gradient border */
+.stars{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mask-image:linear-gradient(#000 55%,transparent)}
+@property --a{syntax:'<angle>';initial-value:0deg;inherits:false}
+.win{border:1px solid transparent;background:linear-gradient(var(--panel),var(--panel)) padding-box,conic-gradient(from var(--a),#8b5cf6,#23233a 30%,#f4b73f 55%,#23233a 80%,#8b5cf6) border-box;animation:rise .9s cubic-bezier(.2,.7,.2,1) 1.3s both,spin 7s linear infinite}
+@keyframes spin{to{--a:360deg}}
+.btn-gold{position:relative;overflow:hidden}
+.btn-gold::after{content:'';position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,#fff8 50%,transparent 60%);transform:translateX(-120%);animation:shine 4s ease-in-out infinite 2s}
+.scrollbar{position:fixed;top:0;left:0;right:0;height:3px;z-index:20;background:linear-gradient(90deg,var(--violet),var(--gold));transform-origin:left;transform:scaleX(0)}
+/* how it works */
+.how{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:28px}
+.how .line{position:absolute;top:27px;left:27px;right:27px;height:2px;background:var(--line)}
+.how .line i{display:block;height:100%;background:linear-gradient(90deg,var(--violet),var(--gold));transform-origin:left;transform:scaleX(0);transition:transform 2s cubic-bezier(.6,0,.2,1) .3s}
+.how.in .line i{transform:scaleX(1)}
+.step{position:relative}
+.dot{position:relative;z-index:1;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--bg);border:2px solid var(--line);color:var(--gold);transition:border-color .5s,box-shadow .5s;transition-delay:calc(var(--k)*480ms + 400ms)}
+.how.in .dot{border-color:var(--gold);box-shadow:0 0 26px #f4b73f55}
+.step h3{margin:16px 0 6px;font-size:19px}
+.step p{color:var(--mute);font-size:15px}
+@media(max-width:700px){.how .line{display:none}}
+/* downloads */
+.dl small{display:block;color:var(--mute);margin:10px 0 20px;font-size:13px;line-height:1.5}
+.dl .btn{width:100%;justify-content:center}

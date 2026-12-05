@@ -1,0 +1,13 @@
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:34px}
+.tabs button{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:#ffffff06;color:var(--mute);font:500 14px Inter,sans-serif;cursor:pointer;transition:color .2s,border-color .2s,background .2s}
+.tabs button:hover{color:var(--text);border-color:#f4b73f66}
+.tabs button.on{color:var(--text);border-color:var(--gold);background:#f4b73f14}
+.tabs svg{color:var(--gold)}
+.bar{position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--gold);transform-origin:left;transform:scaleX(0);animation:fill 6s linear forwards}
+.tabs.hold .bar{animation-play-state:paused}
+@keyframes fill{to{transform:scaleX(1)}}
+.shot{display:inline-block;max-width:100%}
+.shot img{max-height:560px;width:auto;max-width:100%}
+.swap{animation:swap .6s cubic-bezier(.2,.7,.2,1)}
+@keyframes swap{from{opacity:0;transform:translateY(18px) scale(.97);filter:blur(8px)}}
+@media(max-width:600px){.tabs button{padding:8px 12px}.shot img{max-height:70vh}}

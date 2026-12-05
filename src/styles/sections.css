@@ -1,0 +1,20 @@
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding:18px 0}
+.track{display:flex;gap:56px;width:max-content;animation:slide 32s linear infinite;color:var(--mute);font:700 20px 'Bricolage Grotesque',sans-serif;white-space:nowrap}
+@keyframes slide{to{transform:translateX(-50%)}}
+.section{max-width:1080px;margin:0 auto;padding:96px 24px 0}
+.section h2{font-size:clamp(28px,4vw,44px);font-weight:800;line-height:1.1}
+.sub{color:var(--mute);margin:12px 0 36px;max-width:560px}
+.grid{display:grid;gap:16px}
+.g5{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.card svg{color:var(--gold)}
+.card h3{margin:14px 0 6px;font-size:19px}
+.card p,.list p{color:var(--mute);font-size:15px}
+.list{list-style:none;padding:0;border-top:1px solid var(--line)}
+.list li{display:flex;gap:16px;padding:20px 4px;border-bottom:1px solid var(--line)}
+.list svg{color:var(--violet);margin-top:5px;flex:none}
+.list h3{font-size:19px}
+.code{position:relative;max-width:640px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r)}
+.code pre{padding:22px;font:14px/1.9 ui-monospace,Menlo,monospace;overflow-x:auto}
+.code button{position:absolute;top:12px;right:12px;background:#ffffff0d;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:7px;cursor:pointer}
