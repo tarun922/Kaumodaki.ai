@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import useReveal from '../hooks/useReveal.js'
-// "157" counts 0→157, "10+" keeps its suffix, "MIT" just shows.
+// "157" counts 0→157, "10+" keeps its suffix, "BSD-3" just shows.
 export default function CountUp({ value }) {
   const [ref, seen] = useReveal(0.6)
   const target = parseInt(value, 10)

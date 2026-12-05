@@ -9,4 +9,8 @@ import './styles/footer.css'
 import './styles/motion.css'
 import './styles/tour.css'
 import './styles/extra.css'
+import './styles/more.css'
+import './styles/docs.css'
+import './styles/polish.css'
+import './styles/glass.css'
 createRoot(document.getElementById('root')).render(<App />)

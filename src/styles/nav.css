@@ -3,3 +3,12 @@
 .nav-links{display:flex;gap:28px;color:var(--mute);font-size:15px}
 .nav-links a:hover{color:var(--text)}
 @media(max-width:720px){.nav-links{display:none}}
+.menu-btn{display:none;width:40px;height:40px;border-radius:50%;border:1px solid #ffffff24;background:#ffffff0d;color:var(--text);cursor:pointer;place-items:center}
+@media(max-width:720px){
+  .menu-btn{display:grid}
+  .gh{display:none}
+  .nav{justify-content:space-between}
+  .nav.open .nav-links{display:flex;flex-direction:column;gap:4px;position:absolute;top:calc(100% + 10px);left:0;right:0;padding:12px;border-radius:22px;border:1px solid #ffffff1f;background:#12121f;backdrop-filter:blur(18px);box-shadow:0 20px 50px #000a;animation:rise .3s both}
+  .nav.open .nav-links a{padding:12px 14px;border-radius:12px;font-size:16px}
+  .nav.open .nav-links a:hover{background:#ffffff0d}
+}

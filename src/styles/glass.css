@@ -1,0 +1,14 @@
+/* glossy layer: loaded last so it wins */
+body::before{content:'';position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(620px at 12% 18%,#8b5cf622,transparent 70%),radial-gradient(560px at 88% 62%,#f4b73f16,transparent 70%);animation:drift 22s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(3%,-4%) scale(1.12)}}
+.nav{top:12px;margin:12px auto 0;width:calc(100% - 32px);max-width:1100px;border:1px solid #ffffff1f;border-radius:999px;padding:10px 12px 10px 24px;background:linear-gradient(180deg,#1a1a2acc,#10101acc);box-shadow:inset 0 1px 0 #ffffff26,0 14px 40px #0008;backdrop-filter:blur(18px)}
+.card{background:linear-gradient(160deg,#ffffff16,#ffffff06 45%,#ffffff03);border:1px solid #ffffff1c;box-shadow:inset 0 1px 0 #ffffff30,0 18px 44px #0007;backdrop-filter:blur(14px)}
+.win{box-shadow:inset 0 1px 0 #ffffff1f,0 40px 100px #000b,0 0 90px #8b5cf622}
+.count>div{background:linear-gradient(160deg,#ffffff16,#ffffff05);border:1px solid #ffffff1f;box-shadow:inset 0 1px 0 #ffffff30,0 14px 34px #0007;backdrop-filter:blur(14px)}
+.btn{transform:translate(var(--tx,0px),var(--ty,0px));transition:transform .25s cubic-bezier(.2,.7,.2,1),background .2s}
+.btn:hover{transform:translate(var(--tx,0px),calc(var(--ty,0px) - 1px))}
+.btn-gold{background:linear-gradient(180deg,#ffe296,#f4b73f 55%,#d98f1e);color:#2a1a00;box-shadow:inset 0 1px 0 #fffa,inset 0 -2px 0 #0003,0 8px 30px #f4b73f44}
+.btn-ghost{background:linear-gradient(180deg,#ffffff1c,#ffffff08);border:1px solid #ffffff24;box-shadow:inset 0 1px 0 #ffffff2e;backdrop-filter:blur(10px)}
+.tabs button,.badge{backdrop-filter:blur(10px)}
+.shot{box-shadow:inset 0 1px 0 #ffffff26,0 40px 100px #000c,0 0 80px #8b5cf62e}
+.section h2{background:linear-gradient(180deg,#fff,#b9b9d6);-webkit-background-clip:text;background-clip:text;color:transparent}

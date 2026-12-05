@@ -1,35 +1,28 @@
 import Navbar from './components/Navbar.jsx'
-import Hero from './components/Hero.jsx'
-import Providers from './components/Providers.jsx'
-import Modes from './components/Modes.jsx'
-import Agents from './components/Agents.jsx'
-import Safety from './components/Safety.jsx'
-import GetStarted from './components/GetStarted.jsx'
-import Tour from './components/Tour.jsx'
-import HowItWorks from './components/HowItWorks.jsx'
-import Downloads from './components/Downloads.jsx'
+import Banner from './components/Banner.jsx'
 import ScrollBar from './components/ScrollBar.jsx'
-import usePointerGlow from './hooks/usePointerGlow.js'
+import CursorGlow from './components/CursorGlow.jsx'
+import CommandPalette from './components/CommandPalette.jsx'
+import BackToTop from './components/BackToTop.jsx'
+import Landing from './components/Landing.jsx'
+import DocsPage from './components/docs/DocsPage.jsx'
 import Footer from './components/Footer.jsx'
+import usePointerGlow from './hooks/usePointerGlow.js'
+import useHashRoute from './hooks/useHashRoute.js'
 
 export default function App() {
   usePointerGlow()
+  const route = useHashRoute()
   return (
     <>
+      <Banner />
       <ScrollBar />
-      <Navbar />
-      <main>
-        <Hero />
-        <Providers />
-        <HowItWorks />
-        <Tour />
-        <Modes />
-        <Agents />
-        <Safety />
-        <Downloads />
-        <GetStarted />
-      </main>
+      <CursorGlow />
+      <Navbar docs={route.docs} />
+      {route.docs ? <DocsPage id={route.id} /> : <Landing />}
       <Footer />
+      <CommandPalette />
+      <BackToTop />
     </>
   )
 }

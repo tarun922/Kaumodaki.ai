@@ -1,0 +1,35 @@
+import { Terminal } from 'lucide-react'
+
+export default { id: 'commands', title: 'Commands and shortcuts', icon: Terminal,
+  summary: 'Everything you can type in the chat, and the keys that matter.',
+  blocks: [
+    { t: 'h', x: 'Slash commands' },
+    { t: 'table', head: ['Command', 'What it does'], rows: [
+      ['`/chat` `/ask` `/agent <task>` `/architect`', 'Switch mode, or run a task directly'],
+      ['`/study <topic>` `/progress`', 'Start studying, see your progress'],
+      ['`/apply` `/apply merge`', 'Review and bring the agent work into your repo'],
+      ['`/undo` `/diff` `/commit`', 'Restore, show changes, save a checkpoint'],
+      ['`/workspace` `/workspace reset`', 'Where it works, start over'],
+      ['`/add` `/read-only` `/drop` `/ls`', 'Control which files are in context'],
+      ['`/index` `/find` `/tree` `/map`', 'Explore the project and the repo map'],
+      ['`/remember <text>` `/notes` `/forget <n|all>`', 'Notes it keeps in every chat'],
+      ['`/memory` `/unlearn`', 'See or remove what it learned by itself'],
+      ['`/lint` `/test` `/run`', 'Quality checks and your own commands'],
+      ['`/watch`', 'React to `// AI!` and `// AI?` comments in your code'],
+      ['`/focus` `/audit`', 'Keep work in one area, review the audit log'],
+      ['`/trace all`', 'Print the log of the last run'],
+      ['`/persona` `/model` `/set-key` `/conf`', 'Open the builder or settings, create `.buddy.conf.yml`'],
+      ['`/tokens` `/info` `/todos`', 'Information'],
+      ['`/reset` `/clear` `/help`', 'New chat, clear, everything else'],
+    ] },
+    { t: 'h', x: 'Keyboard shortcuts' },
+    { t: 'table', head: ['Keys', 'Action'], rows: [
+      ['`Ctrl/Cmd + Shift + Space`', 'Open the bubble'],
+      ['`Esc`', 'Tuck the bubble away'],
+      ['`Ctrl/Cmd + Shift + B`', 'Open Studio'],
+      ['`Ctrl + S` `Ctrl + P` `Ctrl + Shift + F`', 'Save, go to file, find in files'],
+      ['`Shift + Alt + F`', 'Format the file with Prettier'],
+      ['`F12` or `Ctrl/Cmd + click`', 'Go to definition'],
+      ['`Tab` / `Esc`', 'Accept or dismiss an AI suggestion'],
+    ] },
+  ] }

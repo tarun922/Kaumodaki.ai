@@ -28,4 +28,4 @@ export const SAFETY = [
   { icon: Puzzle, title: 'Plugins start disabled', text: 'Every plugin is off until you approve each permission it asks for.' },
 ]
 
-export const STATS = [['5', 'modes'], ['157', 'built-in tools'], ['10+', 'model providers'], ['MIT', 'license']]
+export const STATS = [['5', 'modes'], ['157', 'built-in tools'], ['10+', 'model providers'], ['BSD-3', 'license']]
