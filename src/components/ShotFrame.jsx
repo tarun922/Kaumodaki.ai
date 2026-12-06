@@ -11,7 +11,7 @@ export default function ShotFrame({ shot }) {
   return (
     <>
       <div className="shot zoomable" {...tilt} onClick={() => setOpen(true)} role="button" tabIndex={0} aria-label="Enlarge screenshot" onKeyDown={e => e.key === 'Enter' && setOpen(true)}>
-        <img src={src} alt={shot.alt} loading="lazy" />
+        <img src={src} alt={shot.alt} width={shot.w} height={shot.h} loading="lazy" decoding="async" />
         <span className="shine" aria-hidden />
         <span className="zoom"><Maximize2 size={15} /></span>
       </div>

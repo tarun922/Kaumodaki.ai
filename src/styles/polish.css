@@ -18,7 +18,7 @@
 .demo-tabs button:hover{color:var(--text);border-color:#f4b73f66}
 .demo-tabs button.on{color:var(--text);border-color:var(--gold);background:#f4b73f14}
 .demo-tabs svg{color:var(--gold)}
-.demo-win{min-height:330px;padding:20px 22px;border-radius:var(--r);border:1px solid #ffffff1c;background:linear-gradient(160deg,#ffffff10,#ffffff04);font:14px/1.9 ui-monospace,Menlo,monospace}
+.demo-win{min-height:520px;padding:20px 22px;border-radius:var(--r);border:1px solid #ffffff1c;background:linear-gradient(160deg,#ffffff10,#ffffff04);font:14px/1.9 ui-monospace,Menlo,monospace}
 .dl{opacity:0;transform:translateY(8px);animation:in .5s forwards}
 .dl b{color:var(--violet);margin-right:10px}
 .dl.you b{color:var(--gold)}
@@ -61,3 +61,4 @@
 /* buttons made with <button> don't inherit text colour or font by default */
 .btn-ghost{color:var(--text)}
 button.btn{font-family:Inter,system-ui,sans-serif;cursor:pointer}
+@media(max-width:600px){.demo-win{min-height:700px}}

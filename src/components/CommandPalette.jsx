@@ -1,12 +1,13 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Search, CornerDownLeft, Compass, BookOpen, Github } from 'lucide-react'
 import { PAGES } from '../docs/index.js'
-import { REPO_URL } from '../data/site.js'
+import { REPO_URL, L } from '../data/site.js'
+import { navigate } from '../router.js'
 
-const SECTIONS = [['How it works', '#how'], ['Watch a run', '#demo'], ['Features', '#features'], ['Free models', '#free'], ['Tour', '#tour'], ['Roadmap', '#roadmap'], ['Download', '#download'], ['Quick start', '#start'], ['FAQ', '#faq']]
+const SECTIONS = [['How it works', '/#how'], ['Watch a run', '/#demo'], ['Features', '/#features'], ['Free models', '/#free'], ['Tour', '/#tour'], ['Roadmap', '/#roadmap'], ['Download', '/#download'], ['Quick start', '/#start'], ['FAQ', '/#faq']]
 const ITEMS = [
-  ...SECTIONS.map(([l, h]) => ({ l, h, k: 'Section', I: Compass })),
-  ...PAGES.map(p => ({ l: p.title, h: `#/docs/${p.id}`, k: 'Docs', I: BookOpen, s: p.summary })),
+  ...SECTIONS.map(([l, h]) => ({ l, h: L(h), k: 'Section', I: Compass })),
+  ...PAGES.map(p => ({ l: p.title, h: L(`/docs/${p.id}/`), k: 'Docs', I: BookOpen, s: p.summary })),
   { l: 'GitHub repository', h: REPO_URL, k: 'Link', I: Github },
   { l: 'Report an issue', h: `${REPO_URL}/issues`, k: 'Link', I: Github },
 ]
@@ -29,7 +30,7 @@ export default function CommandPalette() {
   }, [])
   useEffect(() => { if (open) { setQ(''); setI(0); setTimeout(() => input.current?.focus(), 30) } }, [open])
   useEffect(() => setI(0), [q])
-  const go = x => { if (!x) return; setOpen(false); x.h.startsWith('http') ? window.open(x.h, '_blank', 'noopener') : (location.hash = x.h) }
+  const go = x => { if (!x) return; setOpen(false); x.h.startsWith('http') ? window.open(x.h, '_blank', 'noopener') : navigate(x.h) }
   const onKey = e => {
     if (e.key === 'ArrowDown') { e.preventDefault(); setI(n => Math.min(n + 1, list.length - 1)) }
     else if (e.key === 'ArrowUp') { e.preventDefault(); setI(n => Math.max(n - 1, 0)) }

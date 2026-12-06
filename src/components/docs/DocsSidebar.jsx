@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { Search } from 'lucide-react'
+import { L } from '../../data/site.js'
 import { GROUPS, PAGES } from '../../docs/index.js'
 
 export default function DocsSidebar({ activeId, query, setQuery, matches }) {
@@ -17,7 +18,7 @@ export default function DocsSidebar({ activeId, query, setQuery, matches }) {
         return pages.length ? (
           <nav key={g.title}>
             <h4>{g.title}</h4>
-            {pages.map(p => <a key={p.id} href={`#/docs/${p.id}`} className={p.id === activeId ? 'on' : ''}><p.icon size={15} />{p.title}</a>)}
+            {pages.map(p => <a key={p.id} href={L(`/docs/${p.id}/`)} className={p.id === activeId ? 'on' : ''}><p.icon size={15} />{p.title}</a>)}
           </nav>
         ) : null
       })}

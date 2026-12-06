@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { L } from '../../data/site.js'
 import { slug } from '../../docs/slug.js'
 
 // "On this page" list that highlights the section currently in view.
@@ -12,7 +13,7 @@ export default function DocToc({ page }) {
   }, [page.id])
   return heads.length < 2 ? null : (
     <aside className="dtoc"><h4>On this page</h4>
-      {heads.map(h => <a key={h} href={`#/docs/${page.id}`} onClick={e => { e.preventDefault(); document.getElementById(slug(h))?.scrollIntoView({ behavior: 'smooth' }) }} className={active === slug(h) ? 'on' : ''}>{h}</a>)}
+      {heads.map(h => <a key={h} href={L(`/docs/${page.id}/`)} onClick={e => { e.preventDefault(); document.getElementById(slug(h))?.scrollIntoView({ behavior: 'smooth' }) }} className={active === slug(h) ? 'on' : ''}>{h}</a>)}
     </aside>
   )
 }

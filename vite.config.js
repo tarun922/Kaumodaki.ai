@@ -1,4 +1,8 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-// base './' works for user.github.io/repo AND custom domains
-export default defineConfig({ plugins: [react()], base: './' })
+// GitHub Pages serves a project repo under /<repo>/, so assets and links need that prefix.
+export default defineConfig({
+  plugins: [react()],
+  base: process.env.SITE_BASE || '/Kaumodaki.ai/',
+  ssr: { noExternal: ['lucide-react'] },
+})

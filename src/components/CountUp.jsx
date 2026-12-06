@@ -5,10 +5,11 @@ export default function CountUp({ value }) {
   const [ref, seen] = useReveal(0.6)
   const target = parseInt(value, 10)
   const suffix = String(value).replace(/^\d+/, '')
-  const [n, setN] = useState(0)
+  const [n, setN] = useState(Number.isNaN(target) ? 0 : target) // final value first, so crawlers and no-JS see real numbers
   useEffect(() => {
     if (!seen || Number.isNaN(target)) return
     let raf, t0
+    setN(0)
     const tick = t => {
       t0 ??= t
       const p = Math.min((t - t0) / 1100, 1)

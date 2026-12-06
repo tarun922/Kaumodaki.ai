@@ -3,6 +3,7 @@ import { Cpu } from 'lucide-react'
 export default { id: 'models', title: 'Models and keys', icon: Cpu,
   summary: 'Free first, premium welcome. Add keys, let it rotate between them, or run a model yourself.',
   blocks: [
+    { t: 'note', kind: 'tip', x: 'Looking for exact steps per provider? See the Provider setup page.' },
     { t: 'table', head: ['Option', 'Cost', 'Best for'], rows: [
       ['OpenRouter, Mistral, Gemini, Cerebras, Groq, NIM', 'Free tiers', 'Getting started fast'],
       ['Ollama', 'Free, runs on your PC', 'Full privacy, offline'],

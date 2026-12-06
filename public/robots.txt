@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tarun922.github.io/Kaumodaki.ai/sitemap.xml

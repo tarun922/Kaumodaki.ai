@@ -65,3 +65,8 @@
 .totop.show{opacity:1;transform:none;pointer-events:auto}
 .totop:hover{transform:translateY(-3px)}
 .section+.section::before{content:'';display:block;height:1px;margin:0 auto 0;max-width:1032px;background:linear-gradient(90deg,transparent,#8b5cf655,#f4b73f55,transparent);transform:translateY(-48px)}
+.nf{text-align:center;padding-top:140px}
+.nf svg{color:var(--gold)}
+.nf h1{font-size:clamp(36px,6vw,64px);margin:14px 0}
+.nf .sub{margin-inline:auto}
+.nf .cta{display:flex;justify-content:center;gap:12px;margin-top:10px}

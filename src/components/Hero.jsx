@@ -4,7 +4,7 @@ import StarField from './StarField.jsx'
 import CountUp from './CountUp.jsx'
 import Countdown from './Countdown.jsx'
 import useCountdown from '../hooks/useCountdown.js'
-import { REPO_URL, RELEASES_URL, LAUNCH } from '../data/site.js'
+import { REPO_URL, RELEASES_URL, LAUNCH, L } from '../data/site.js'
 import { STATS } from '../data/content.js'
 
 const LINES = [['An', 'open-source', 'agent'], ['that', 'lives', 'in', 'your', 'IDE.']]
@@ -26,7 +26,7 @@ export default function Hero() {
         {done
           ? <a className="btn btn-gold" href={RELEASES_URL} target="_blank" rel="noreferrer"><Download size={17} /> Download</a>
           : <a className="btn btn-gold" href={REPO_URL} target="_blank" rel="noreferrer"><Star size={17} /> Star on GitHub</a>}
-        <a className="btn btn-ghost" href="#tour">Take the tour</a>
+        <a className="btn btn-ghost" href={L('/#tour')}>Take the tour</a>
       </div>
       <Countdown />
       <AgentWindow />
