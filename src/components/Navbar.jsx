@@ -14,7 +14,7 @@ export default function Navbar({ docs }) {
   const close = () => setOpen(false)
   return (
     <header className={`nav ${open ? 'open' : ''}`}>
-      <a className="brand" href={L('/')} onClick={close}><Logo />{SITE.domain}</a>
+      <a className="brand" href={L('/')} onClick={close}><Logo size={46} />{SITE.domain}</a>
       <nav className="nav-links" onClick={close}>
         {docs
           ? <><a href={L('/')}>Home</a><a href={L('/docs/')} className="on">Docs</a><a href={`${REPO_URL}/issues`} target="_blank" rel="noreferrer">Issues</a></>

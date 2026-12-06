@@ -28,7 +28,7 @@ export function getMeta(route) {
     jsonld: [
       { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Kaumodaki.ai', url: SITE_URL + '/' },
       { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'Kaumodaki', alternateName: 'Kaumodaki.ai', url: SITE_URL + '/', description: HOME_DESC,
-        applicationCategory: 'DeveloperApplication', operatingSystem: 'Windows, macOS, Linux', license: 'https://opensource.org/licenses/BSD-3-Clause', sameAs: [REPO_URL],
+        applicationCategory: 'DeveloperApplication', image: SITE_URL + '/icon-512.png', operatingSystem: 'Windows, macOS, Linux', license: 'https://opensource.org/licenses/BSD-3-Clause', sameAs: [REPO_URL],
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } },
     ],
   }

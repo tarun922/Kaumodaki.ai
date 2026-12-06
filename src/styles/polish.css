@@ -1,6 +1,6 @@
 /* brand + nav */
 .brand{display:inline-flex;align-items:center;gap:10px}
-.logo{filter:drop-shadow(0 0 10px #f4b73f66);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.logo{filter:drop-shadow(0 0 12px #ff8fc066);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
 .brand:hover .logo{transform:rotate(-8deg) scale(1.1)}
 .fbrand b{display:inline-flex;align-items:center;gap:10px}
 .nav-links a{position:relative}

@@ -12,7 +12,7 @@ export default function Footer() {
   return (
     <footer className="footer">
       <div className="fcols">
-        <div className="fbrand"><b><Logo size={24} />{SITE.domain}</b><p>An open-source AI agent that lives in your IDE. Your keys, your machine, review before anything touches your repo.</p></div>
+        <div className="fbrand"><b><Logo size={44} />{SITE.domain}</b><p>An open-source AI agent that lives in your IDE. Your keys, your machine, review before anything touches your repo.</p></div>
         {COLS.map(([t, links]) => (
           <nav key={t}><h4>{t}</h4>{links.map(([l, h]) => <a key={l} href={h.startsWith('/') ? L(h) : h} {...(h.startsWith('http') ? { target: '_blank', rel: 'noreferrer' } : {})}>{l}</a>)}</nav>
         ))}
